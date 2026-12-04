@@ -9,3 +9,5 @@ Aplicativo web instalável para organizar tarefas, exercícios, estudos e planil
 - `requirements.txt`: dependências do servidor.
 
 Os dados ficam salvos no navegador e não são sincronizados com o servidor.
+
+Site criado para adquirir habilidades básicas, praticas e iniciais na área de tecnologia
